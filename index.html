@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Zuzanna25</title>
+
+  <!-- Open Graph limpio -->
+  <meta property="og:title" content="Amelia20">
+  <meta property="og:description" content="Oliwia19">
+  <meta property="og:image" content="https://i.postimg.cc/tJ6qT9PP/580303321-122111119515027098-8271675894358658353-n.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+
+  <link rel="dns-prefetch" href="https://video.wixstatic.com">
+  <link rel="preconnect" href="https://video.wixstatic.com" crossorigin>
+  <link rel="preconnect" href="https://static.wixstatic.com">
+  <link rel="preconnect" href="https://i.postimg.cc">
+  <link rel="preload" href="https://i.postimg.cc/sx4FFZ6z/474912419-1155758698971053-3468443940585015726-n.jpg" as="image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+      line-height:1.6;color:#fff;height:100vh;overflow:hidden;position:relative;
+      text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;background:#000
+    }
+
+    .background-image{
+      display:block;position:fixed;top:0;left:0;width:100%;height:100%;
+      background:url('https://static.wixstatic.com/media/b022dd_14a30705bcd14dac9678d09a1a251a58~mv2.jpg') center/cover no-repeat;
+      z-index:0
+    }
+
+    .video-background{
+      position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);
+      width:auto;height:100%;z-index:1;overflow:visible
+    }
+
+    .video-background video{
+      height:100%;width:auto;object-fit:contain;will-change:transform
+    }
+
+    .video-overlay{
+      position:fixed;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.15);z-index:2
+    }
+
+    .container{
+      position:relative;z-index:10;max-width:800px;margin:0 auto;padding:20px;
+      height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center
+    }
+
+    .overlay-content{
+      background:rgba(0,0,0,0.3);backdrop-filter:blur(1px);
+      border:1px solid rgba(255,255,255,0.25);border-radius:16px;
+      padding:15px 25px;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,0.3);
+      max-width:500px;width:90%;animation:fadeInUp 0.8s cubic-bezier(0.4,0,0.2,1)
+    }
+
+    @keyframes fadeInUp{
+      from{opacity:0;transform:translateY(40px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    h1{
+      font-family:'Playfair Display',serif;
+      font-size:2.5rem;font-weight:700;margin-bottom:18px;line-height:1.3;
+      text-shadow:2px 2px 15px rgba(0,0,0,0.9);letter-spacing:0.5px
+    }
+
+    .subtitle{
+      font-size:1.25rem;margin-bottom:35px;font-weight:400;
+      text-shadow:2px 2px 10px rgba(0,0,0,0.9);opacity:0.95
+    }
+
+    .cta-button{
+      display:inline-block;background:linear-gradient(45deg,#e91e63,#9c27b0);color:#fff;
+      padding:18px 45px;font-size:1.1rem;border-radius:50px;text-decoration:none;font-weight:600;
+      box-shadow:0 12px 35px rgba(233,30,99,0.5);transition:all 0.25s cubic-bezier(0.4,0,0.2,1);
+      margin-top:25px;text-transform:uppercase;letter-spacing:2px;cursor:pointer;
+      border:none;outline:none;will-change:transform;font-family:'Montserrat',sans-serif
+    }
+
+    .cta-button:hover{
+      transform:translateY(-4px) scale(1.02);
+      box-shadow:0 18px 45px rgba(233,30,99,0.65);color:#fff;text-decoration:none
+    }
+
+    .cta-button:active{transform:translateY(-2px) scale(0.98)}
+
+    /* Badge LIVE */
+    .live-badge{
+      position:absolute;top:10px;left:10px;z-index:15;
+      background:rgba(0,0,0,0.7);backdrop-filter:blur(5px);
+      border:1px solid rgba(255,255,255,0.2);border-radius:15px;
+      padding:4px 10px;display:flex;align-items:center;gap:6px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.5);
+      animation:fadeIn 1s ease-out
+    }
+
+    @keyframes fadeIn{
+      from{opacity:0}
+      to{opacity:1}
+    }
+
+    .live-dot{
+      width:6px;height:6px;background:#ff0000;border-radius:50%;
+      animation:pulse-dot 1.5s ease-in-out infinite;
+      box-shadow:0 0 8px rgba(255,0,0,0.8)
+    }
+
+    @keyframes pulse-dot{
+      0%,100%{opacity:1;transform:scale(1)}
+      50%{opacity:0.6;transform:scale(1.2)}
+    }
+
+    .live-text{
+      color:#fff;font-weight:700;font-size:0.65rem;
+      text-transform:uppercase;letter-spacing:1px;
+      text-shadow:1px 1px 5px rgba(0,0,0,0.9)
+    }
+
+    /* Video overlay con información tipo TikTok */
+    .video-info-overlay{
+      position:absolute;top:45px;left:10px;right:15px;z-index:15;
+      pointer-events:none
+    }
+
+    .username-display{
+      display:flex;align-items:center;gap:6px;
+      animation:fadeIn 1.2s ease-out
+    }
+
+    .username-text{
+      color:#fff;font-weight:700;font-size:0.7rem;
+      text-shadow:2px 2px 10px rgba(0,0,0,1);
+      background:rgba(0,0,0,0.6);padding:4px 10px;border-radius:15px;
+      backdrop-filter:blur(5px);border:1px solid rgba(255,255,255,0.2)
+    }
+
+    /* Botones de interacción tipo TikTok */
+    .interaction-buttons{
+      position:absolute;bottom:80px;right:10px;z-index:15;
+      display:flex;flex-direction:column;gap:12px;align-items:center;
+      animation:fadeIn 1.4s ease-out
+    }
+
+    .interaction-btn{
+      display:flex;flex-direction:column;align-items:center;gap:3px;
+      color:#fff;cursor:pointer;transition:transform 0.2s ease
+    }
+
+    .interaction-btn:hover{transform:scale(1.1)}
+
+    .interaction-icon{
+      width:28px;height:28px;border-radius:50%;
+      background:rgba(0,0,0,0.7);backdrop-filter:blur(8px);
+      display:flex;align-items:center;justify-content:center;
+      font-size:1rem;border:1.5px solid rgba(255,255,255,0.25);
+      box-shadow:0 3px 10px rgba(0,0,0,0.6);font-weight:bold
+    }
+
+    .interaction-count{
+      font-size:0.6rem;font-weight:700;
+      text-shadow:2px 2px 10px rgba(0,0,0,1);
+      background:rgba(0,0,0,0.5);padding:1px 5px;border-radius:6px
+    }
+
+    .heart-icon{color:#ff2e63}
+    .comment-icon{color:#fff}
+    .share-icon{color:#fff}
+
+    /* Animación del corazón */
+    @keyframes heartBeat{
+      0%,100%{transform:scale(1)}
+      25%{transform:scale(1.15)}
+      50%{transform:scale(1)}
+    }
+
+    /* Página de reglas (oculta inicialmente) */
+    .rules-page{
+      display:none;
+      background:rgba(0,0,0,0.4);backdrop-filter:blur(2px);
+      border:1px solid rgba(255,255,255,0.25);border-radius:16px;
+      padding:18px 15px;max-width:380px;width:100%;
+      animation:fadeInUp 0.8s cubic-bezier(0.4,0,0.2,1);
+      overflow-y:auto;max-height:90vh
+    }
+
+    .rules-page.active{display:block}
+
+    .rules-title{
+      font-family:'Poppins',sans-serif;
+      font-size:0.9rem;font-weight:700;margin-bottom:15px;text-align:center;
+      text-shadow:2px 2px 15px rgba(0,0,0,0.9);line-height:1.3
+    }
+
+    .rule-item{
+      background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.15);
+      border-radius:10px;padding:10px;margin-bottom:10px;
+      font-size:0.7rem;line-height:1.5;text-align:left;
+      text-shadow:1px 1px 8px rgba(0,0,0,0.9);font-family:'Inter',sans-serif
+    }
+
+    .hidden{display:none}
+
+    /* En móviles */
+    @media(max-width:768px){
+      body{height:100dvh;overflow-y:auto}
+      .background-image{display:none}
+      .video-background{height:100dvh;width:100%;transform:none;top:0;left:0}
+      .video-background video{width:100%;height:100%;object-fit:cover}
+      .container{height:100dvh;padding:15px 12px}
+      .overlay-content{
+        padding:25px 18px;background:rgba(0,0,0,0.4);border-radius:18px;
+        border:1px solid rgba(255,255,255,0.2);backdrop-filter:blur(2px)
+      }
+      h1{font-size:1.65rem;margin-bottom:14px;margin-top:0;line-height:1.4}
+      .subtitle{font-size:0.9rem;margin-bottom:18px}
+      .cta-button{padding:12px 26px;font-size:0.9rem;margin-top:10px;letter-spacing:1.5px}
+      .rules-page{
+        padding:25px 20px;max-height:85vh;background:rgba(0,0,0,0.5)
+      }
+      .rules-title{font-size:1.4rem;margin-bottom:20px}
+      .rule-item{padding:15px;font-size:0.9rem;margin-bottom:15px}
+    }
+
+    @media(max-width:380px){
+      h1{font-size:1.35rem;margin-top:0;line-height:1.4}
+      .subtitle{font-size:0.82rem}
+      .cta-button{padding:12px 24px;font-size:0.88rem}
+      .overlay-content{padding:20px 14px}
+      .rules-title{font-size:1.2rem}
+      .rule-item{font-size:0.85rem;padding:12px}
+      .live-badge{top:15px;left:15px;padding:6px 14px}
+      .live-dot{width:8px;height:8px}
+      .live-text{font-size:0.8rem;letter-spacing:1px}
+      .video-info-overlay{top:60px;left:15px}
+      .username-text{font-size:0.95rem;padding:6px 14px}
+      .interaction-buttons{bottom:100px;right:12px;gap:18px}
+      .interaction-icon{width:42px;height:42px;font-size:1.4rem}
+      .interaction-count{font-size:0.75rem;padding:2px 6px}
+    }
+  </style>
+</head>
+<body>
+  <div class="background-image"></div>
+
+  <div class="video-background">
+    <video autoplay muted loop playsinline preload="metadata" poster="https://static.wixstatic.com/media/b022dd_14a30705bcd14dac9678d09a1a251a58~mv2.jpg">
+      <source src="https://video.wixstatic.com/video/b022dd_0eaed5598e434a91b236d992cfb48a94/1080p/mp4/file.mp4" type="video/mp4">
+      <source src="https://video.wixstatic.com/video/b022dd_0eaed5598e434a91b236d992cfb48a94/720p/mp4/file.mp4" type="video/mp4">
+    </video>
+
+    <!-- Badge LIVE -->
+    <div class="live-badge">
+      <div class="live-dot"></div>
+      <span class="live-text">Live</span>
+    </div>
+
+    <!-- Información de usuario tipo TikTok -->
+    <div class="video-info-overlay">
+      <div class="username-display">
+        <span class="username-text">@user301852</span>
+      </div>
+    </div>
+
+    <!-- Botones de interacción tipo TikTok -->
+    <div class="interaction-buttons">
+      <div class="interaction-btn">
+        <div class="interaction-icon heart-icon">♥</div>
+        <span class="interaction-count">24.5K</span>
+      </div>
+      <div class="interaction-btn">
+        <div class="interaction-icon comment-icon">💬</div>
+        <span class="interaction-count">1,892</span>
+      </div>
+      <div class="interaction-btn">
+        <div class="interaction-icon share-icon">⤴</div>
+        <span class="interaction-count">3,421</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="video-overlay"></div>
+
+  <div class="container">
+    <!-- Página inicial -->
+    <div class="overlay-content" id="initialPage">
+      <h1>Ekskluzywne usługi dla właścicieli. Prosimy o zachowanie dyskrecji podczas spotkań z kimś..</h1>
+      <button class="cta-button" onclick="showRules()">Aby kontynuować</button>
+    </div>
+
+    <!-- Página de reglas -->
+    <div class="rules-page" id="rulesPage">
+      <p class="rules-title"><b>MUSISZ PRZESTRZEGAĆ ZASAD TALLE</b></p>
+      
+      <div class="rule-item">
+        💋 Jeśli widzisz kogoś, kogo znasz, NIE rozgłaszaj tego i nie plotkuj.
+      </div>
+      
+      <div class="rule-item">
+        💋 Jeśli uprawiasz seks z którymś z naszych użytkowników, Twoim obowiązkiem jest ochrona się przed chorobami przenoszonymi drogą płciową.
+      </div>
+      
+      <div class="rule-item">
+        💋 Szanuj prawa seksualne innych użytkowników. Nasi użytkownicy to prawdziwi mężczyźni i kobiety, a nie gwiazdy porno ani prostytutki..
+      </div>
+
+      <div style="text-align:center;margin-top:30px">
+        <a href="https://www.quick-linker.xyz/s/63e1ad615201c?sub2=banner_pin&track=001&subsource=fb&ext_click_id=fb_campaigns" class="cta-button" target="_blank" rel="noopener noreferrer">akceptuje</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showRules(){
+      document.getElementById('initialPage').classList.add('hidden');
+      document.getElementById('rulesPage').classList.add('active');
+    }
+
+    history.pushState(null,null,location.href);
+    window.onpopstate=function(){location.href="https://www.quick-linker.xyz/s/63e1ad615201c?sub2=banner_pin&track=001&subsource=fb&ext_click_id=fb_campaigns"};
+  </script>
+
+  <script id="_waugfm">var _wau = _wau || []; _wau.push(["dynamic", "marciano", "gfm", "c4302bffffff", "small"]);</script>
+  <script async src="//waust.at/d.js"></script>
+</body>
+</html>
